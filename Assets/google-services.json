@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "147992806470",
+    "project_id": "unityleaderboard-ce110",
+    "storage_bucket": "unityleaderboard-ce110.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:147992806470:android:68400819c1806e622a7647",
+        "android_client_info": {
+          "package_name": "com.david.firebasegame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw3--Xw6R1aE1nsRLwlocpbtPGd1wfdy4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
